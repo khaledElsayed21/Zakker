@@ -1,17 +1,50 @@
-# zakker
+# Zakker
 
-A new Flutter project.
+A simple study planner app built with Flutter. Organize your subjects, track the tasks inside each one, and see your progress at a glance.
+
+## Features
+
+- **Manage subjects:** add, edit, and delete subjects.
+- **Manage tasks:** add, edit, and delete tasks inside each subject.
+- **Mark tasks as done:** completed tasks move below the unfinished ones.
+- **Search:** quickly find a subject by typing part of its name.
+- **Progress overview:** the subjects screen shows, for each subject, how many tasks it has and how many are completed.
+- **Local storage:** all data is saved with a local SQLite database (sqflite).
+
+## Screenshots
+
+![Subjects screen](screenshots/subjects.jpeg)
+
+![Tasks screen](screenshots/tasks.jpeg)
+
+![Search](screenshots/search.jpeg)
+
+## Tech Stack
+
+- Flutter and Dart
+- sqflite (SQLite) for local data persistence
+
+## Project Structure
+
+```
+lib/
+├── database/    # Database helper
+├── models/      # Subject and Task models
+├── screens/     # Subjects screen and Tasks screen
+└── main.dart    # App entry point
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Install Flutter: https://docs.flutter.dev/get-started/install
+2. Clone the repository:
+   git clone https://github.com/khaledElsayed21/Zakker.git
+3. Install dependencies: `flutter pub get`
+4. Run the app: `flutter run`
 
-A few resources to get you started if this is your first Flutter project:
+## Author
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Khaled El Sayed**
+Computer Science student at Benha University
+GitHub: https://github.com/khaledElsayed21
+```
