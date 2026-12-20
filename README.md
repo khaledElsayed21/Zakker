@@ -17,7 +17,7 @@ A simple study planner app built with Flutter. Organize your subjects, track the
 
 ![Tasks screen](screenshots/tasks.jpeg.png)
 
-![Search](screenshots/search.jpeg.pmg)
+![Search](screenshots/search.jpeg.png)
 
 ## Tech Stack
 
